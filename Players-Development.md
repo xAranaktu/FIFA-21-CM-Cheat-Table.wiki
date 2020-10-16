@@ -2,4 +2,24 @@
 
 **This feature requiers Cheat Table v21.1.0.4 or newer**
 
-In FIFA 21 EA has changed the players training in manager career mode.
+In FIFA 21 EA has changed the training system in manager career mode. Now instead of 5 drills per week we have team training and development plans.
+The team training allows you to "train" sharpness, morale and form (all of them are editable through cheat table, no point to make special script for this training).
+The attributes can be trained in development plans.
+
+In Cheat Table v21.1.0.4 I've added a script which allows you to manipulate the exp received by players.
+
+![](https://i.imgur.com/72r0I6k.png)
+
+Players are earning the experience points from development plans once a few, between Saturday and Sunday. But also, from playing games (there might be more factors, but I know only these two).
+Script allows you to manipulate te received exp from all sources. Doesn't matter if it's from development plan or from match (or anything other).
+All players in your team are being affected by it (except these loaned out).
+
+Each "training" session is around 100xp points. For example if your player has 50 sprint speed (`65313` xp) and you want him to reach 80 sprint speed (`130560 xp`) he needs 65247 xp.
+You can check the exact requirements in [XpLevelRequirements.csv file](https://pastebin.com/WTh7AgVD)
+
+The `Exp Multiplier` allows you to speed up the training. For example, if you set the `Exp Multiplier` to `1.5` then player will grow `50%` faster if you set the `Exp Multiplier` to `2` then player will grow `2 times` faster, if you set the `Exp Multiplier` to `5` then player will grow `5 times` faster etc.
+The `Bonus Exp` allows to set the extra exp value that will be assigned to trained attributes in each session. For example if you set `Bonus Exp` to `250` then each session will give players around `350` exp (250 + 100)
+
+`Exp Multiplier` and `Bonus Exp` can be combined (`Exp Multiplier` is applied first). So, for example if normal session will give your player 90exp and you set the `Exp Multiplier` to `2.5` and Bonus exp to `200` then your player will receive `425` xp ( (90*2.5) + 200) 
+
+
