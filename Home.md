@@ -406,6 +406,9 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `transferwindowend2` 
     * `transferwindowstart1` 
     * `transferwindowstart2` 
+* **Players Development ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Players-Development))** 
+  * `Bonus Exp` 
+  * `Exp Multiplier` 
 * **Hire Scouts ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Hire-Scouts))** 
   * **Free 5/5 Scouts ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Free-55-Scouts))** 
   * _Detailed Info_ 
