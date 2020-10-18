@@ -21,3 +21,6 @@
   - For teamids and playerids I use [sofifa](https://sofifa.com/) or [FIFATracker](https://fifatracker.net)
   - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FIFA 21 IDs sheet](https://docs.google.com/spreadsheets/d/13OGH_owsdChC52PflHv1SsqfBnFIJLu81kALHKOxl_g/edit?usp=sharing)
   - Some of the IDs can be also found in [game database](http://soccergaming.com/index.php?threads/fifa-21-databases.6468897/)
+
+* __What does modifier do?__
+  - As you probably know, game has formulas to calculate player overall basing on player attributes. `modifier` field that you can find in-game database table called `players` is responsible for modifying player overall rating without touching his attributes. Value for it can be from `-5` to `5`. For example, if player ovr calculated by the game is `80` and `modifier` value is `1` then player ovr in-game will be `81`.
