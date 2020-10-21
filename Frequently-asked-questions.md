@@ -14,6 +14,13 @@
 * __Where can I report bug?__
   - On [Discord](https://discord.gg/va9EtdB) or [here](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/labels/bug)
   
+* __How can I use lua scripts from "users scripts" folder?
+  - https://i.imgur.com/xZMqzTc.gifv
+  - Load your CM save
+  - Open Lua Engine in Cheat Engine (Memory view -> Tools -> Lua Engine)
+  - In top left corner of Lua Engine Window click on File -> Open Script
+  - Click on 'Execute' button to execute script and wait for 'done' message box.
+
 * __Can I buy player who “recently joined a club”?__
   - Yes, you need to edit "playerjointeamdate". Value "158229" should be fine. You will find it in "FIFA Database->Database Tables->Players table->Player Info".
 
@@ -22,5 +29,32 @@
   - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FIFA 21 IDs sheet](https://docs.google.com/spreadsheets/d/13OGH_owsdChC52PflHv1SsqfBnFIJLu81kALHKOxl_g/edit?usp=sharing)
   - Some of the IDs can be also found in [game database](http://soccergaming.com/index.php?threads/fifa-21-databases.6468897/)
 
+* __How can I make player to retire/not retire?__
+  - Change the `isretiring` field. 
+    - In Cheat table you can find it under `FIFA Database Tables -> Players Table -> Player Info` 
+![](https://i.imgur.com/qL6krow.png)
+    - In `GUI -> Players Editor`, here:
+![](https://i.imgur.com/AlSYzEW.png)
+
 * __What does modifier do?__
   - As you probably know, game has formulas to calculate player overall basing on player attributes. `modifier` field that you can find in-game database table called `players` is responsible for modifying player overall rating without touching his attributes. Value for it can be from `-5` to `5`. For example, if player ovr calculated by the game is `80` and `modifier` value is `1` then player ovr in-game will be `81`.
+
+* __What does the primary and secondary attributes range do?__
+  - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
+
+    - DRIBBLING
+    - SHOT POWER
+    - VISION
+    - INTERCEPTIONS
+    - MARKING
+    - CURVE
+
+  secondary:
+
+    - STAMINA
+    - ACCELERATION
+    - BALANCE
+    - SPRINT SPEED
+  so, when you have set PRIMARY_ATTRIBUTES_RANGE = [10, 20] and now when game is generating new attack minded player with 60 dribbling it will also add a random number from range 10-20 to this 60 dribbling. So he may end up with 70-80 dribbling.
+
+  WARNING! In FIFA 18 I've noticed that this script is reponsible for generating regens with very high ovr. In my career Ronaldo regen had ~88 ovr at 16 yo, same with Buffon and other good players.
