@@ -6,7 +6,7 @@
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
 **RISK LEVEL**:
-- 1/5 (Very that this script will harm your cm save.)
+- 1/5 (Very small chance that this script will harm your cm save.)
 
 **DESCRIPTION**:
   In Player Career mode your manager will always agree on your transfer request
