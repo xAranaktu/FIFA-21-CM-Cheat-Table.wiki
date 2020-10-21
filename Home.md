@@ -406,9 +406,243 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `transferwindowend2` 
     * `transferwindowstart1` 
     * `transferwindowstart2` 
+  * _career_users Table_ 
+    * `agentname` 
+    * `clubteamid` 
+    * `firstname` 
+    * `goalnews` 
+    * `leagueid` 
+    * `leagueseasonmessagesent` 
+    * `nationalityid` 
+    * `nationalteamid` 
+    * `playertype` 
+    * `primarycompobjid` 
+    * `seasoncount` 
+    * `sponsorid` 
+    * `surname` 
+    * `userid` 
+    * `usertype` 
+    * `wage` 
+  * _default_mentalities Table_ 
+    * `defensivedepth` 
+    * `defensivestyle` 
+    * `defensivewidth` 
+    * `formationaudioid` 
+    * `formationfullnameid` 
+    * `mentalityid` 
+    * `offensivestyle` 
+    * `offensivewidth` 
+    * `offset0x` 
+    * `offset0y` 
+    * `offset10x` 
+    * `offset10y` 
+    * `offset1x` 
+    * `offset1y` 
+    * `offset2x` 
+    * `offset2y` 
+    * `offset3x` 
+    * `offset3y` 
+    * `offset4x` 
+    * `offset4y` 
+    * `offset5x` 
+    * `offset5y` 
+    * `offset6x` 
+    * `offset6y` 
+    * `offset7x` 
+    * `offset7y` 
+    * `offset8x` 
+    * `offset8y` 
+    * `offset9x` 
+    * `offset9y` 
+    * `playerid0` 
+    * `playerid1` 
+    * `playerid10` 
+    * `playerid2` 
+    * `playerid3` 
+    * `playerid4` 
+    * `playerid5` 
+    * `playerid6` 
+    * `playerid7` 
+    * `playerid8` 
+    * `playerid9` 
+    * `playerinstruction0_1` 
+    * `playerinstruction0_2` 
+    * `playerinstruction10_1` 
+    * `playerinstruction10_2` 
+    * `playerinstruction1_1` 
+    * `playerinstruction1_2` 
+    * `playerinstruction2_1` 
+    * `playerinstruction2_2` 
+    * `playerinstruction3_1` 
+    * `playerinstruction3_2` 
+    * `playerinstruction4_1` 
+    * `playerinstruction4_2` 
+    * `playerinstruction5_1` 
+    * `playerinstruction5_2` 
+    * `playerinstruction6_1` 
+    * `playerinstruction6_2` 
+    * `playerinstruction7_1` 
+    * `playerinstruction7_2` 
+    * `playerinstruction8_1` 
+    * `playerinstruction8_2` 
+    * `playerinstruction9_1` 
+    * `playerinstruction9_2` 
+    * `playersinboxcorner` 
+    * `playersinboxcross` 
+    * `playersinboxfk` 
+    * `position0` 
+    * `position1` 
+    * `position10` 
+    * `position2` 
+    * `position3` 
+    * `position4` 
+    * `position5` 
+    * `position6` 
+    * `position7` 
+    * `position8` 
+    * `position9` 
+    * `sourceformationid` 
+    * `teamid` 
+  * _default_teamsheets Table_ 
+    * `captainid` 
+    * `customsub0in` 
+    * `customsub0out` 
+    * `customsub1in` 
+    * `customsub1out` 
+    * `customsub2in` 
+    * `customsub2out` 
+    * `freekicktakerid` 
+    * `leftcornerkicktakerid` 
+    * `leftfreekicktakerid` 
+    * `longkicktakerid` 
+    * `penaltytakerid` 
+    * `playerid0` 
+    * `playerid1` 
+    * `playerid10` 
+    * `playerid11` 
+    * `playerid12` 
+    * `playerid13` 
+    * `playerid14` 
+    * `playerid15` 
+    * `playerid16` 
+    * `playerid17` 
+    * `playerid18` 
+    * `playerid19` 
+    * `playerid2` 
+    * `playerid20` 
+    * `playerid21` 
+    * `playerid22` 
+    * `playerid23` 
+    * `playerid24` 
+    * `playerid25` 
+    * `playerid26` 
+    * `playerid27` 
+    * `playerid28` 
+    * `playerid29` 
+    * `playerid3` 
+    * `playerid30` 
+    * `playerid31` 
+    * `playerid32` 
+    * `playerid33` 
+    * `playerid34` 
+    * `playerid35` 
+    * `playerid36` 
+    * `playerid37` 
+    * `playerid38` 
+    * `playerid39` 
+    * `playerid4` 
+    * `playerid40` 
+    * `playerid41` 
+    * `playerid42` 
+    * `playerid43` 
+    * `playerid44` 
+    * `playerid45` 
+    * `playerid46` 
+    * `playerid47` 
+    * `playerid48` 
+    * `playerid49` 
+    * `playerid5` 
+    * `playerid50` 
+    * `playerid51` 
+    * `playerid6` 
+    * `playerid7` 
+    * `playerid8` 
+    * `playerid9` 
+    * `rightcornerkicktakerid` 
+    * `rightfreekicktakerid` 
+    * `teamid` 
+  * _formations Table_ 
+    * `attackers` 
+    * `defenders` 
+    * `formationaudioid` 
+    * `formationfullnameid` 
+    * `formationid` 
+    * `formationname` 
+    * `midfielders` 
+    * `offensiverating` 
+    * `offset0x` 
+    * `offset0y` 
+    * `offset10x` 
+    * `offset10y` 
+    * `offset1x` 
+    * `offset1y` 
+    * `offset2x` 
+    * `offset2y` 
+    * `offset3x` 
+    * `offset3y` 
+    * `offset4x` 
+    * `offset4y` 
+    * `offset5x` 
+    * `offset5y` 
+    * `offset6x` 
+    * `offset6y` 
+    * `offset7x` 
+    * `offset7y` 
+    * `offset8x` 
+    * `offset8y` 
+    * `offset9x` 
+    * `offset9y` 
+    * `playerinstruction0_1` 
+    * `playerinstruction0_2` 
+    * `playerinstruction10_1` 
+    * `playerinstruction10_2` 
+    * `playerinstruction1_1` 
+    * `playerinstruction1_2` 
+    * `playerinstruction2_1` 
+    * `playerinstruction2_2` 
+    * `playerinstruction3_1` 
+    * `playerinstruction3_2` 
+    * `playerinstruction4_1` 
+    * `playerinstruction4_2` 
+    * `playerinstruction5_1` 
+    * `playerinstruction5_2` 
+    * `playerinstruction6_1` 
+    * `playerinstruction6_2` 
+    * `playerinstruction7_1` 
+    * `playerinstruction7_2` 
+    * `playerinstruction8_1` 
+    * `playerinstruction8_2` 
+    * `playerinstruction9_1` 
+    * `playerinstruction9_2` 
+    * `position0` 
+    * `position1` 
+    * `position10` 
+    * `position2` 
+    * `position3` 
+    * `position4` 
+    * `position5` 
+    * `position6` 
+    * `position7` 
+    * `position8` 
+    * `position9` 
+    * `relativeformationid` 
+    * `teamid` 
 * **Players Development ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Players-Development))** 
   * `Bonus Exp` 
   * `Exp Multiplier` 
+* _Manager_ 
+  * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Make-ManagerID-editable))** 
+    * `ManagerID` 
 * **Hire Scouts ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Hire-Scouts))** 
   * **Free 5/5 Scouts ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Free-55-Scouts))** 
   * _Detailed Info_ 
@@ -447,8 +681,27 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
       * `Cost` 
       * `First Name` 
       * `Last Name` 
+* **Job Offers ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Job-Offers))** 
+  * _Club Team_ 
+    * `Club Team ID` 
+    * `Wage` 
+    * _Optional (only visual change)_ 
+      * `League ID` 
+      * `Table Position` 
+      * `W` 
+      * `D` 
+      * `L` 
+  * _National Team_ 
+    * `National Team ID` 
+    * `Objective - World Cup` 
+    * `Objective - Continent Cup` 
 * _Play As Player_ 
   * **Positive decision on transfer request ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Positive-decision-on-transfer-request))** 
+  * **Create Transfer Offer ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Create-Transfer-Offer))** 
+    * `New Team ID` 
+    * `Current Team ID` 
+    * `Transfer SUM` 
+    * `Wage` 
 * _Morale_ 
   * _Mass edit players morale in team_ 
     * **All Players - Very Unhappy ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-All-Players---Very-Unhappy))** 
@@ -467,9 +720,43 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
   * **Set at 100 on change ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Set-at-100-on-change))** 
 * _Sharpness_ 
   * **Set at 100 on change ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Set-at-100-on-change))** 
-* _Youth Academy_ 
+* **Youth Academy ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Youth-Academy))** 
+  * **Generate new report ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Generate-new-report))** 
+  * **Generate players with custom ID ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Generate-players-with-custom-ID))** 
+    * `PlayerID 1` 
+    * `PlayerID 2` 
+    * `PlayerID 3` 
+    * `PlayerID 4` 
+    * `PlayerID 5` 
+    * `PlayerID 6` 
+    * `PlayerID 7` 
+    * `PlayerID 8` 
+    * `PlayerID 9` 
+    * `PlayerID 10` 
+    * `PlayerID 11` 
+    * `PlayerID 12` 
+    * `PlayerID 13` 
+    * `PlayerID 14` 
+    * `PlayerID 15` 
   * **Send scout to any country ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Send-scout-to-any-country))** 
     * `Nationality` 
+  * **Allow multiple scouts in same country ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-multiple-scouts-in-same-country))** 
+  * **15 Players per report ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-15-Players-per-report))** 
+    * `Num of players per report` 
+  * **Reveal ovr and pot ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Reveal-ovr-and-pot))** 
+  * **Min age for promotion = 0 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Min-age-for-promotion-=-0))** 
+  * **Custom Attribute Range ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Custom-Attribute-Range))** 
+    * `Primary range low` 
+    * `Primary range high` 
+    * `Secondary range low` 
+    * `Secondary range high` 
+  * **Custom Age Range ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Custom-Age-Range))** 
+    * `Min Age` 
+    * `Max Age` 
+  * **Custom Potential ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Custom-Potential))** 
+    * `All Tiers Potential` 
+  * **100% chance for 5* weak foot ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-100%-chance-for-5-weak-foot))** 
+  * **100% chance for 5* skill moves ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-100%-chance-for-5-skill-moves))** 
 * _Global Transfer Network_ 
   * **Reveal player data (scouting players not needed) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Reveal-player-data-(scouting-players-not-needed)))** 
 * _Match Settings_ 
