@@ -22,7 +22,7 @@ The `Bonus Exp` allows to set the extra exp value that will be assigned to train
 
 `Exp Multiplier` and `Bonus Exp` can be combined (`Exp Multiplier` is applied first). So, for example if normal session will give your player 90exp and you set the `Exp Multiplier` to `2.5` and Bonus exp to `200` then your player will receive `425` xp ( (90*2.5) + 200) 
 
-**Boosting only specific players**
+# Boosting only specific players
 
 In Cheat Table v21.1.0.6 or newer you can define list of players that should receive the boost.
 Let's say you are managing FC Barcelona and you want to boost only Messi (ID: 158023) and Marc-André ter Stegen (ID: 192448).
