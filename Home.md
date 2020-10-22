@@ -637,9 +637,42 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `position9` 
     * `relativeformationid` 
     * `teamid` 
+* _Club Finances_ 
+  * `Transfer Budget` 
 * **Players Development ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Players-Development))** 
   * `Bonus Exp` 
   * `Exp Multiplier` 
+  * _Boost only players_ 
+    * `PlayerID 1` 
+    * `PlayerID 2` 
+    * `PlayerID 3` 
+    * `PlayerID 4` 
+    * `PlayerID 5` 
+    * `PlayerID 6` 
+    * `PlayerID 7` 
+    * `PlayerID 8` 
+    * `PlayerID 9` 
+    * `PlayerID 10` 
+    * `PlayerID 11` 
+    * `PlayerID 12` 
+    * `PlayerID 13` 
+    * `PlayerID 14` 
+    * `PlayerID 15` 
+    * `PlayerID 16` 
+    * `PlayerID 17` 
+    * `PlayerID 18` 
+    * `PlayerID 19` 
+    * `PlayerID 20` 
+    * `PlayerID 21` 
+    * `PlayerID 22` 
+    * `PlayerID 23` 
+    * `PlayerID 24` 
+    * `PlayerID 25` 
+    * `PlayerID 26` 
+    * `PlayerID 27` 
+    * `PlayerID 28` 
+    * `PlayerID 29` 
+    * `PlayerID 30` 
 * _Manager_ 
   * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Make-ManagerID-editable))** 
     * `ManagerID` 
@@ -764,6 +797,10 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `StadiumID` 
   * **Half Length ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Half-Length))** 
     * `Half Length` 
+* _Transfer HUB_ 
+  * **Change Release Clause value to 1 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Change-Release-Clause-value-to-1))** 
+  * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-Transfer-approach))** 
+  * **Allow Loan approach ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-Loan-approach))** 
 * **Side Changer ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Side-Changer))** 
   * **CPU vs CPU ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-CPU-vs-CPU))** 
   * **Control Home Team ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Control-Home-Team))** 
