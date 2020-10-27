@@ -423,6 +423,39 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `userid` 
     * `usertype` 
     * `wage` 
+  * _career_playercontract Table_ 
+    * `contract_date` 
+    * `contract_status` 
+    * `duration_months` 
+    * `isperformancebonusachieved` 
+    * `last_status_change_date` 
+    * `loan_wage_split` 
+    * `performancebonuscount` 
+    * `performancebonuscountachieved` 
+    * `performancebonustype` 
+    * `performancebonusvalue` 
+    * `playerid` 
+    * `playerrole` 
+    * `signon_bonus` 
+    * `teamid` 
+    * `wage` 
+  * _career_users Table_ 
+    * `agentname` 
+    * `clubteamid` 
+    * `firstname` 
+    * `goalnews` 
+    * `leagueid` 
+    * `leagueseasonmessagesent` 
+    * `nationalityid` 
+    * `nationalteamid` 
+    * `playertype` 
+    * `primarycompobjid` 
+    * `seasoncount` 
+    * `sponsorid` 
+    * `surname` 
+    * `userid` 
+    * `usertype` 
+    * `wage` 
   * _default_mentalities Table_ 
     * `defensivedepth` 
     * `defensivestyle` 
@@ -864,3 +897,6 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `PlayerID 34` 
     * `PlayerID 35` 
 * **Free & Unlimited Releasing Players ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Free-&-Unlimited-Releasing-Players))** 
+* _AT YOUR OWN RISK_ 
+  * _NOT RECOMMENDED TO USE_ 
+    * **Disable Player Growth Manager ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Disable-Player-Growth-Manager))** 
