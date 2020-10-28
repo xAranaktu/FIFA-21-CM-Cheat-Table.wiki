@@ -6,6 +6,7 @@
   * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Auto-Activating-scripts-at-startup)
   * [Editing Player](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Editing-Player)
   * [Editing Player Age](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Editing-Player-Age)
+  * [Editing Player Name](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Editing-player-name)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
   * [Players Development](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Players-Development)
   * [CPU vs. CPU](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/CPUvsCPU)
