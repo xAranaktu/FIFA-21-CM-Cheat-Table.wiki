@@ -14,6 +14,7 @@ The tool called `Standalone Live Editor` is now just called `FIFA 21 Live Editor
 
 Here is screenshot how the tool looks like:
 ![](https://i.imgur.com/slOHdPc.png)
+![](https://i.imgur.com/5DMyXE9.png)
 
 First time with cheat table? Check [Getting Started](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Getting-Started) Guide
 
@@ -706,6 +707,16 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `PlayerID 28` 
     * `PlayerID 29` 
     * `PlayerID 30` 
+* _Editing Player_ 
+  * **Player Data ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Player-Data))** 
+    * `First Name` 
+    * `Last Name` 
+    * `Known As` 
+    * `Kit Name` 
+    * `Birth Year` 
+    * `Birth Month` 
+    * `Birth Day` 
+    * `Kit Number` 
 * _Manager_ 
   * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Make-ManagerID-editable))** 
     * `ManagerID` 
