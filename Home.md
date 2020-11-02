@@ -779,6 +779,12 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `Current Team ID` 
     * `Transfer SUM` 
     * `Wage` 
+  * _Training_ 
+    * **Unlimited Training Sessions ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Unlimited-Training-Sessions))** 
+    * **Always Best Grade ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Always-Best-Grade))** 
+    * **More efficient training ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-More-efficient-training))** 
+      * `Multiplier` 
+    * **Training Everyday ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Training-Everyday))** 
 * _Morale_ 
   * _Mass edit players morale in team_ 
     * **All Players - Very Unhappy ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-All-Players---Very-Unhappy))** 
