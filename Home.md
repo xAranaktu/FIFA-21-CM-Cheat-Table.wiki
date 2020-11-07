@@ -773,6 +773,7 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `Objective - World Cup` 
     * `Objective - Continent Cup` 
 * _Play As Player_ 
+  * **Unlock Play Buttons ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Unlock-Play-Buttons))** 
   * **Positive decision on transfer request ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Positive-decision-on-transfer-request))** 
   * **Create Transfer Offer ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Create-Transfer-Offer))** 
     * `New Team ID` 
@@ -914,6 +915,8 @@ First time with cheat table? Check [Getting Started](https://github.com/xAranakt
     * `PlayerID 34` 
     * `PlayerID 35` 
 * **Free & Unlimited Releasing Players ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Free-&-Unlimited-Releasing-Players))** 
+* _Other_ 
+  * **Freeze Lineup ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Freeze-Lineup))** 
 * _AT YOUR OWN RISK_ 
   * _NOT RECOMMENDED TO USE_ 
     * **Disable Player Growth Manager ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Disable-Player-Growth-Manager))** 
