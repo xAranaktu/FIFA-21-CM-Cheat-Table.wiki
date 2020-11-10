@@ -742,6 +742,8 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `Birth Day` 
     * `Kit Number` 
 * _Manager_ 
+  * **Manager Rating - 99 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Manager-Rating---99))** 
+  * **Manager Never Retire ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Manager-Never-Retire))** 
   * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Make-ManagerID-editable))** 
     * `ManagerID` 
 * **Hire Scouts ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Hire-Scouts))** 
@@ -872,6 +874,10 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `StadiumID` 
   * **Half Length ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Half-Length))** 
     * `Half Length` 
+  * **Time Of Day ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Time-Of-Day))** 
+    * `Time Of Day` 
+  * **Weather ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Weather))** 
+    * `Weather` 
 * _Transfer HUB_ 
   * **Change Release Clause value to 1 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Change-Release-Clause-value-to-1))** 
   * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-Transfer-approach))** 
