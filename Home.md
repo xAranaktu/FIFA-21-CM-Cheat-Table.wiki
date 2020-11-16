@@ -46,6 +46,13 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
 ### Current Features available in the latest version of FIFA 21 CM Cheat Table
 * _Non-CM Related_ 
   * **Dont Pause Game on AltTab ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Dont-Pause-Game-on-AltTab))** 
+  * _Game Settings_ 
+    * **Camera ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Camera))** 
+      * `Camera Height` 
+      * `Camera Zoom` 
+      * `Pro Camera Zoom` 
+      * `Pro Camera Speed` 
+      * `Pro Camera Swing` 
 * _FIFA Database Tables_ 
   * _Players Table_ 
     * _Player Info_ 
@@ -878,10 +885,26 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `Time Of Day` 
   * **Weather ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Weather))** 
     * `Weather` 
+* **Sim Match Settings ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Sim-Match-Settings))** 
+  * `Max Cards` 
+  * `Max Injures` 
+  * **Don't lose stamina ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Don't-lose-stamina))** 
+  * `Base Fatigue` 
 * _Transfer HUB_ 
   * **Change Release Clause value to 1 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Change-Release-Clause-value-to-1))** 
   * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-Transfer-approach))** 
   * **Allow Loan approach ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Allow-Loan-approach))** 
+* _Player Contract_ 
+  * **Contract Negotiation ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Contract-Negotiation))** 
+    * `Wage` 
+    * `Contract Length` 
+    * `Release Clause` 
+    * `Squad Role` 
+    * `Signing Bonus` 
+    * `Bonus Type` 
+    * `Bonus Type - Count` 
+    * `Bonus Type - Sum` 
+  * **Disable negotiation status checks ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Disable-negotiation-status-checks))** 
 * **Side Changer ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Side-Changer))** 
   * **CPU vs CPU ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-CPU-vs-CPU))** 
   * **Control Home Team ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Control-Home-Team))** 
