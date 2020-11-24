@@ -9,6 +9,7 @@ Match-fixing allows you to set the exact score of any upcoming game. You can als
 ![](https://i.imgur.com/60qP0jW.png)
 
 3. Click on "Fix Match" to add new fixed match
+
 ![](https://i.imgur.com/9naX7vj.png)
 
 4. Cheat Table will ask you to input
