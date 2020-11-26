@@ -36,6 +36,10 @@
     - In `GUI -> Players Editor`, here:
 ![](https://i.imgur.com/AlSYzEW.png)
 
+* __Can you add "A" grade in manager career mode training?__
+    - In FIFA 21 game, players training has been replaced with development plans. If you want to boost your players attributes through training then use scripts under [Players Development](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Players-Development).
+  The "training" itself that your players have every 2 days or so is only affecting players sharpness. The cheat table already allows you to edit player sharpness, so there is no point in adding just another feature which doing basically the same thing as other. You can do it through GUI->Players Editor (you can set sharpness there manually for each player) or under "Sharpness" section, there is script [Set at 100 on change](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Set-at-100-on-change). Activate it, simulate 2 or 3 days and all your players will have 100 sharpness. 
+
 * __What does modifier do?__
   - As you probably know, game has formulas to calculate player overall basing on player attributes. `modifier` field that you can find in-game database table called `players` is responsible for modifying player overall rating without touching his attributes. Value for it can be from `-5` to `5`. For example, if player ovr calculated by the game is `80` and `modifier` value is `1` then player ovr in-game will be `81`.
 
