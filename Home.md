@@ -53,6 +53,17 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
       * `Pro Camera Zoom` 
       * `Pro Camera Speed` 
       * `Pro Camera Swing` 
+  * **Free Fly Camera ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Free-Fly-Camera))** 
+    * `Use Gamepad for camera movement` 
+    * `Disable Zoom` 
+    * `Camera rotation multiplier` 
+    * `Camera move speed` 
+    * `X` 
+    * `Y` 
+    * `Z` 
+    * `RotV` 
+    * `RotH` 
+    * `Zoom` 
 * _FIFA Database Tables_ 
   * _Players Table_ 
     * _Player Info_ 
@@ -241,6 +252,15 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
       * `runningcode2` 
       * `iscustomized` 
       * `usercaneditname` 
+  * _Editedplayernames Table_ 
+    * `commonname` 
+    * `firstname` 
+    * `playerid` 
+    * `playerjerseyname` 
+    * `surname` 
+  * _Dcplayernames Table_ 
+    * `nameid` 
+    * `name` 
   * _Teamplayerlinks Table_ 
     * `artificialkey` 
     * `form` 
@@ -702,6 +722,26 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `position9` 
     * `relativeformationid` 
     * `teamid` 
+* _Unique Player Movement_ 
+  * **Unique Sprint Style ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Unique-Sprint-Style))** 
+    * _Sprint Like:_ 
+      * **Messi (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Messi-(edit-playerids-inside-script!)))** 
+      * **Cristiano Ronaldo (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Cristiano-Ronaldo-(edit-playerids-inside-script!)))** 
+      * **Robben (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Robben-(edit-playerids-inside-script!)))** 
+      * **Yaya Toure (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Yaya-Toure-(edit-playerids-inside-script!)))** 
+      * **Bale (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Bale-(edit-playerids-inside-script!)))** 
+      * **Pogba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Pogba-(edit-playerids-inside-script!)))** 
+      * **Mbappe (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Mbappe-(edit-playerids-inside-script!)))** 
+      * **Neymar (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Neymar-(edit-playerids-inside-script!)))** 
+      * **Lukaku (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Lukaku-(edit-playerids-inside-script!)))** 
+      * **Aubameyang (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Aubameyang-(edit-playerids-inside-script!)))** 
+      * **Aguero (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Aguero-(edit-playerids-inside-script!)))** 
+      * **A. Sanchez (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-A.-Sanchez-(edit-playerids-inside-script!)))** 
+      * **Dybala (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Dybala-(edit-playerids-inside-script!)))** 
+      * **De Bruyne (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-De-Bruyne-(edit-playerids-inside-script!)))** 
+      * **Salah (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Salah-(edit-playerids-inside-script!)))** 
+      * **Jordi Alba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Jordi-Alba-(edit-playerids-inside-script!)))** 
+      * **Alphonso Davies (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Alphonso-Davies-(edit-playerids-inside-script!)))** 
 * _Club Finances_ 
   * `Transfer Budget` 
 * **Players Development ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Players-Development))** 
@@ -813,6 +853,32 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `Current Team ID` 
     * `Transfer SUM` 
     * `Wage` 
+  * **Accomplishments ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Accomplishments))** 
+    * **All -> 9999 ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-All---9999))** 
+    * _------------------------_ 
+      * `Goals scored` 
+      * `Goals from Outside the Box` 
+      * `Goals from 30 Yards Out` 
+      * `Goals from Finesse Shots` 
+      * `Goals from Penalty Shots` 
+      * `Score In A Penalty Shootout` 
+      * `Goals From Free Kicks` 
+      * `Goals from Headers` 
+      * `Goals from Jumping Headers` 
+      * `Goals from Volleys` 
+      * `Goals from the Weak Foot` 
+      * `Goals from the Weak Foot Outside The Box` 
+      * `Goals from Volleys Inside the Box` 
+      * `Goals from Volleys with your Weak Foot` 
+      * `Goals From Hat Tricks` 
+      * `Assists` 
+      * `Assists from Corners` 
+      * `Assists from Crosses` 
+      * `Assists from Through Balls` 
+      * `Shots on target` 
+      * `On Target Headers` 
+      * `Passes` 
+      * `Short Passes` 
   * _Training_ 
     * **Unlimited Training Sessions ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Unlimited-Training-Sessions))** 
     * **Always Best Grade ([desc](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/desc-Always-Best-Grade))** 
