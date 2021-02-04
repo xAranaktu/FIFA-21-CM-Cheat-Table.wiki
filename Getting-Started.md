@@ -9,7 +9,7 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 # Video Tutorial
 - [FIFA 21 Career Mode Cheat Table - Getting Started](https://youtu.be/OPlkcmy0aXg)
 # Installing Cheat Engine 6.8.1
-To run and use the FIFA 21 Career Mode Cheat Table you need to download and install [Cheat Engine 6.8.1](https://mega.nz/file/JEtTTCiD#h-Py9TT5OhuJkvGq7-Sd96UaD14QA62MRfVvc30Iy8A). Other versions of Cheat Engine may or may not work.
+To run and use the FIFA 21 Career Mode Cheat Table you need to download and install [Cheat Engine 6.8.1](https://www.mediafire.com/file/gabsbsr8sbcqgcv/CheatEngine681.rar/file). Other versions of Cheat Engine may or may not work.
 
 Turn off your internet before you run its installer to avoid installing the unwanted software.
 Installing process is nothing special. You have done it thousand of times. But, if you somehow never installed any software then check on youtube for tutorials -> "how to install cheat engine". There is plenty of them, showing basically how to click the "next" button in the installer. 
