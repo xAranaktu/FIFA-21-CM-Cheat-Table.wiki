@@ -8,8 +8,8 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 
 # Video Tutorial
 - [FIFA 21 Career Mode Cheat Table - Getting Started](https://youtu.be/OPlkcmy0aXg)
-# Installing Cheat Engine 6.8.1
-To run and use the FIFA 21 Career Mode Cheat Table you need to download and install [Cheat Engine 6.8.1](https://gofile.io/d/fhGGCk). Other versions of Cheat Engine may or may not work.
+# Installing Cheat Engine
+To run and use the FIFA 21 Career Mode Cheat Table you need to download and install latest version of [Cheat Engine](https://cheatengine.org/downloads.php). If you already have Cheat Engine 6.8.1 or newer you don't need to do this.
 
 Turn off your internet before you run its installer to avoid installing the unwanted software.
 Installing process is nothing special. You have done it thousand of times. But, if you somehow never installed any software then check on youtube for tutorials -> "how to install cheat engine". There is plenty of them, showing basically how to click the "next" button in the installer. 
@@ -37,7 +37,7 @@ __IF YOU RUN IT WITHOUT UNZIPPING IT WILL NOT WORK__
 1. (optional) Move the downloaded zip file to your desktop. It will be easier to find and access it later
 2. Unzip the content of `FIFA 21 Cheat Table.zip`. To do it, right click on the file and then press unzip to `FIFA 21 Cheat Table\\`
 3. The `FIFA 21 Cheat Table` folder should appear in the same directory where `FIFA 21 Cheat Table.zip` file was. 
-4. (optional) You can delete the "FIFA 20 - Live Editor.zip" file as you no longer need it.
+4. (optional) You can delete the "FIFA 21 - Live Editor.zip" file as you no longer need it.
 5. Done
 
 After unziping/installing your folder with cheat table should look like this:
@@ -50,7 +50,7 @@ So, please, keep the original file structure.
 # Run FIFA 21 Cheat Table
 1. Run FIFA 21 and enter main menu
 ![FIFA 21 Main Menu](https://i.imgur.com/yfRaTmA.png)
-2. Run Cheat Engine 6.8.1
+2. Run Cheat Engine
 3. Open "FIFA21.CETRAINER" file in cheat engine and wait a few seconds until it will finish loading. During this process Cheat Engine may not responding. It's normal behaviour. Just wait patiently.
 ![Opening Cheat Table](https://i.imgur.com/ivXOhRj.gif)
 4. You should get the popup message "Ready to use". Which means that everything has loaded and you can start using the tool.
