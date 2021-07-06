@@ -37,7 +37,7 @@ __IF YOU RUN IT WITHOUT UNZIPPING IT WILL NOT WORK__
 1. (optional) Move the downloaded zip file to your desktop. It will be easier to find and access it later
 2. Unzip the content of `FIFA 21 Cheat Table.zip`. To do it, right click on the file and then press unzip to `FIFA 21 Cheat Table\\`
 3. The `FIFA 21 Cheat Table` folder should appear in the same directory where `FIFA 21 Cheat Table.zip` file was. 
-4. (optional) You can delete the "FIFA 21 - Live Editor.zip" file as you no longer need it.
+4. (optional) You can delete the "FIFA 21 - Cheat Table.zip" file as you no longer need it.
 5. Done
 
 After unziping/installing your folder with cheat table should look like this:
