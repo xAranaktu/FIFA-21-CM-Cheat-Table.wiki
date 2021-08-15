@@ -28,7 +28,7 @@ Enter squad hub and hover Frenkie De Jong.
 
 ![](https://i.imgur.com/3WHDlT7.png)
 
-Then in the Live Editor GUI press "Players Editor" button
+Then in the Cheat Table GUI press "Players Editor" button
 
 ![](https://i.imgur.com/ZOfdzeC.png)
 
