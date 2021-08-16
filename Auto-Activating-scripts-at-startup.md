@@ -1,4 +1,4 @@
-In v21.1.0.4+ you can choose which script will be automatically activated at live editor startup.
+In v21.1.0.4+ you can choose which script will be automatically activated at Cheat Table startup.
 
 ***
 
@@ -6,7 +6,7 @@ In v21.1.0.4+ you can choose which script will be automatically activated at liv
 
 ![Step 1](https://i.imgur.com/8nQQEvL.png)
 
-**2. Open Live Editor Settings**
+**2. Open Cheat Table Settings**
 
 ![Step 2](https://i.imgur.com/MAqu0ev.png)
 
@@ -14,7 +14,7 @@ In v21.1.0.4+ you can choose which script will be automatically activated at liv
 
 ![Step 3](https://i.imgur.com/VenNqIb.png)
 
-**4. Hold "CTRL" on your keyboard and click on the things that you want to be activated when you run Live Editor.**
+**4. Hold "CTRL" on your keyboard and click on the things that you want to be activated when you run Cheat Table.**
 
 ![Step 4](https://i.imgur.com/eKeU2ww.gif)
 
@@ -22,4 +22,4 @@ In v21.1.0.4+ you can choose which script will be automatically activated at liv
 
 ![Step 5](https://i.imgur.com/3rkr2i0.png)
 
-**6. Done. Highlighted entries will be automatically activated when you run Live Editor next time.**
+**6. Done. Highlighted entries will be automatically activated when you run Cheat Table next time.**
