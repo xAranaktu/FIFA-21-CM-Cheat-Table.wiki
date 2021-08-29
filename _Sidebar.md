@@ -10,5 +10,6 @@
   * [Editing Player Name](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Editing-player-name)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
   * [Match-fixing](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Match-fixing)
+  * [Schedule Editor](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Match-Schedule-Editor)
   * [Players Development](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/Players-Development)
   * [CPU vs. CPU](https://github.com/xAranaktu/FIFA-21-CM-Cheat-Table/wiki/CPUvsCPU)
