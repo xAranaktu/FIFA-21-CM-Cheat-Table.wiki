@@ -9,7 +9,7 @@ Match Schedule Editor allows you to change the date of your upcoming games. I su
 3. In game go to calendar and switch to the month in which you want to reschedule games
 
 ![](https://i.imgur.com/Awffozk.png)
-![](https://i.imgur.com/Awffozk.png)
+![](https://i.imgur.com/j2JWgSd.png)
 
 4. Back to Schedule Editor and hit refresh button in top left corner
 
